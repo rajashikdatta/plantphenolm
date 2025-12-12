@@ -39,8 +39,7 @@ Output: {prediction, confidence, decision, evidence}
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/PlantPhenoLM.git
-cd PlantPhenoLM
+git clone https://github.com/rajashikdatta/plantphenolm.git
 
 # Create virtual environment
 python -m venv venv
