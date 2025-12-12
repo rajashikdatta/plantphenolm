@@ -212,19 +212,6 @@ where:
 
 See `requirements.txt` for specific versions.
 
-## Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@inproceedings{plantphenolm2025,
-  title={Tool-Grounded LLMs for Plant Genotype Prediction with Selective Prediction},
-  author={[Your Name]},
-  booktitle={AAAI Bridge Program},
-  year={2025}
-}
-```
-
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
@@ -235,4 +222,4 @@ This work explores the intersection of classical ML, tool-augmented LLMs, and se
 
 ## Contact
 
-For questions or collaborations, please open an issue or contact [your email].
+For questions or collaborations, please open an issue.
